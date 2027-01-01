@@ -1,0 +1,9 @@
+torch>=2.2
+numpy
+scipy
+scikit-learn
+matplotlib
+jupyterlab
+ipykernel
+# optionnel (bonus du TD2) :
+adversarial-robustness-toolbox
